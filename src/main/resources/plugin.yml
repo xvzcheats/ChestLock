@@ -1,0 +1,19 @@
+name: ChestLock
+version: 1.0.0
+main: com.example.chestlock.ChestLockPlugin
+# Verify this matches the API version for 26.4.1.
+api-version: '26.4'
+description: Lock chests, trapped chests and barrels so only you and trusted players can use them.
+
+commands:
+  lock:
+    description: Lock the container you are looking at, or manage trusted players.
+    usage: /lock [trust|untrust <player>]
+  unlock:
+    description: Unlock the container you are looking at.
+    usage: /unlock
+
+permissions:
+  chestlock.bypass:
+    description: Open, break and manage any locked container.
+    default: op
